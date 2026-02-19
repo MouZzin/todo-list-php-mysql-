@@ -1,0 +1,43 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-image: url('MEDIAS/plus.png'); 
+    padding: 50px;
+}
+
+.container {
+    max-width: 2000px;
+    margin: 40px ; /* Centre le container horizontalement */
+    background: #e7dab1fa; 
+    padding: 40px; /* Augmenté pour que le texte ne colle pas aux bords */
+    box-shadow: 0px 10px 50px #f15e1afd; 
+    border-radius: 30px;
+    
+}
+
+
+ h2 {
+    background-color: #ff6c2825; 
+    color: #fa621b;
+    text-align: center;
+    border-radius: 10px;
+}
+
+h3 {
+    text-align: center;
+}
+
+/* Structure Flexbox pour Liste + Image */
+.i_flex, .b_flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+    margin-bottom: 30px;
+}
+
+
+
+
+.t-img img, .b_flex video {
+    border-radius: 15px;
+    box-shadow: 20px 9px 15px #0000003e;
+}

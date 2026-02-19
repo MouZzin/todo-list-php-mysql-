@@ -1,0 +1,114 @@
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-image: url('MEDIAS/1copie.png'); 
+    background-repeat: no-repeat;
+    background-size: 100% ;    /* L'image prend toute la largeur sans se déformer */
+    margin: 180px; /* Réduit pour ne pas écraser le contenu */
+}
+
+.container {
+    max-width: 999px; /* largeur du tableau */
+    background: #e7dfb1cd; /* Ajouté pour que ton ombre orange ressorte bien */
+    padding: 10px;
+    box-shadow: 80px 20px 70px#ff6c28fd;
+    border-radius: 30px;
+    justify-content: center;
+}
+
+h1, h2 {
+    color: #ff6c28;
+    text-align: center;
+}
+
+/* Tableaux */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 45px;
+}
+
+th, td {
+    padding: 9px;
+    border-bottom: 4px solid#ff772867;
+}
+
+th {
+    background-color: #fff197;
+    color: rgb(0, 0, 0);
+}
+
+/* Formulaires */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+input[type="text"], input[type="date"],textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 3px solid#ff772867; 
+    border-radius: 20px;
+}
+
+/* Boutons modif et supp sur l'index */
+
+.btn-edit, .btn-sup {
+    padding: 5px 5px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin: 2px;
+}
+
+
+
+.btn-edit {
+     background-color: #000000ee; color: white; 
+    } 
+
+.btn-sup {
+     background-color: #f90019; color: white;
+     }
+
+/* Bouton Enregistrer */
+
+button[type="submit"] {
+    margin-top: 20px;
+    background-color: #ff6c28;;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px; 
+}
+
+
+/* btn Eng  */
+.btn-add {
+    padding: 10px 10px;
+    background-color:#ff6c28;
+    color: white; 
+    text-decoration: none;     /* On enlève le soulignement */
+    border-radius: 50px;     
+    font-weight: bolder;
+    margin-bottom: 20px;
+}
+
+
+.btn-add:hover {
+    background-color: #ff9100db; 
+}
+
+/* btn Rtr */
+.btn-back {
+    display: inline-block;
+    margin-top: 10px;
+    color: #ff6c28;; 
+    text-decoration: none; 
+     font-weight: bolder;
+}
+.btn-back:hover {
+    color: #ff9100;
+}
